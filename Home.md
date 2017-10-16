@@ -1,6 +1,7 @@
 
 
-`version: '3'
+<pre>
+version: '3'
 services:
     nginx:
         image: nginx:latest
@@ -38,4 +39,4 @@ services:
 
 volumes:
     data:
-`
+</pre>
