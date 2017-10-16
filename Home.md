@@ -1,6 +1,6 @@
-``Welcome to the laravel wiki!
 
-version: '3'
+
+`version: '3'
 services:
     nginx:
         image: nginx:latest
@@ -38,4 +38,4 @@ services:
 
 volumes:
     data:
-``
+`
