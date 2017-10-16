@@ -1,4 +1,4 @@
-Welcome to the laravel wiki!
+`Welcome to the laravel wiki!
 
 version: '3'
 services:
@@ -38,3 +38,4 @@ services:
 
 volumes:
     data:
+`
